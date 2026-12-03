@@ -1,11 +1,11 @@
 {
   "bayer": {
-    "precio": 54.54,
+    "precio": 54.84,
     "moneda": "EUR",
-    "variacion": 0.26,
-    "variacionPct": 0.48,
-    "apertura": 53.76,
-    "momento": "2026-12-02T18:25:24Z",
+    "variacion": 0,
+    "variacionPct": 0,
+    "apertura": 54.6,
+    "momento": "2026-12-03T20:56:18Z",
     "estado": "Retail Early/Late",
     "fuente": "Xetra"
   },
@@ -77,6 +77,6 @@
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": false,
-  "actualizado": "2026-12-02T23:21:51.681Z"
+  "carburantesObsoleto": true,
+  "actualizado": "2026-12-03T22:18:33.309Z"
 }
