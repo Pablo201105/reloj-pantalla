@@ -1,12 +1,12 @@
 {
   "bayer": {
-    "precio": 55.1,
+    "precio": 54.84,
     "moneda": "EUR",
-    "variacion": 0.52,
-    "variacionPct": 0.95,
+    "variacion": 0.66,
+    "variacionPct": 1.21,
     "apertura": 55.34,
-    "momento": "2026-12-04T10:51:59Z",
-    "estado": "Continuous Trading",
+    "momento": "2026-12-04T18:56:39Z",
+    "estado": "Retail Early/Late",
     "fuente": "Xetra"
   },
   "bayerObsoleto": false,
@@ -49,19 +49,19 @@
   "ciberObsoleto": true,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "04/12/2026 12:00",
+    "generado": "04/12/2026 20:00",
     "total": 32,
     "goa": {
       "min": 1.549,
-      "media": 1.683,
-      "max": 1.855,
+      "media": 1.682,
+      "max": 1.845,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
       "estaciones": 32
     },
     "g95": {
       "min": 1.289,
-      "media": 1.437,
+      "media": 1.436,
       "max": 1.594,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
@@ -78,5 +78,5 @@
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
   "carburantesObsoleto": false,
-  "actualizado": "2026-12-04T11:07:07.000Z"
+  "actualizado": "2026-12-04T19:47:24.502Z"
 }
