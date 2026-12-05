@@ -5,7 +5,7 @@
     "variacion": 0.66,
     "variacionPct": 1.21,
     "apertura": 55.34,
-    "momento": "2026-12-04T18:56:39Z",
+    "momento": "2026-12-04T19:47:43Z",
     "estado": "Retail Early/Late",
     "fuente": "Xetra"
   },
@@ -49,11 +49,11 @@
   "ciberObsoleto": true,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "04/12/2026 20:00",
+    "generado": "05/12/2026 03:00",
     "total": 32,
     "goa": {
       "min": 1.549,
-      "media": 1.682,
+      "media": 1.681,
       "max": 1.845,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
@@ -61,7 +61,7 @@
     },
     "g95": {
       "min": 1.289,
-      "media": 1.436,
+      "media": 1.433,
       "max": 1.594,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
@@ -78,5 +78,5 @@
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
   "carburantesObsoleto": false,
-  "actualizado": "2026-12-04T19:47:24.502Z"
+  "actualizado": "2026-12-05T02:18:24.685Z"
 }
