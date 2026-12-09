@@ -5,7 +5,7 @@
     "variacion": -0.52,
     "variacionPct": -0.95,
     "apertura": 54.84,
-    "momento": "2026-12-08T19:02:28Z",
+    "momento": "2026-12-08T20:10:12Z",
     "estado": "Retail Early/Late",
     "fuente": "Xetra"
   },
@@ -77,6 +77,6 @@
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": false,
-  "actualizado": "2026-12-08T19:37:30.218Z"
+  "carburantesObsoleto": true,
+  "actualizado": "2026-12-09T04:18:46.577Z"
 }
