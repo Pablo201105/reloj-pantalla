@@ -49,23 +49,23 @@
   "ciberObsoleto": true,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "12/12/2026 09:00",
-    "total": 32,
+    "generado": "13/12/2026 01:00",
+    "total": 31,
     "goa": {
       "min": 1.539,
-      "media": 1.647,
-      "max": 1.824,
-      "rotulo": "LAVAPLUS",
-      "direccion": "AVENIDA AJALVIR, 3",
-      "estaciones": 32
+      "media": 1.638,
+      "max": 1.779,
+      "rotulo": "GASEXPRESS",
+      "direccion": "CARRETERA DAGANZO KM. 3",
+      "estaciones": 31
     },
     "g95": {
       "min": 1.289,
-      "media": 1.419,
-      "max": 1.594,
+      "media": 1.411,
+      "max": 1.539,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
-      "estaciones": 32
+      "estaciones": 31
     },
     "adblue": {
       "min": 0.699,
@@ -78,5 +78,5 @@
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
   "carburantesObsoleto": false,
-  "actualizado": "2026-12-12T08:26:38.151Z"
+  "actualizado": "2026-12-13T00:31:38.671Z"
 }
