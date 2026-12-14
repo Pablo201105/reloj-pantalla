@@ -12,12 +12,20 @@ const ISIN = "DE000BAY0017";
 const UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 " +
            "(KHTML, like Gecko) Chrome/124.0 Safari/537.36";
 
-async function pedirJson(url) {
+// SANS ISC exige un User-Agent descriptivo que identifique al script y bloquea
+// a los clientes automatizados que fingen ser un navegador (sobre todo desde
+// IPs de datacenter como las de GitHub Actions). Por eso usa el suyo propio.
+const UA_ISC = "reloj-pantalla/1.0 (+https://github.com/pablo201105/reloj-pantalla)";
+
+async function pedirJson(url, ua = UA) {
   // Sin cabecera Origin a proposito (ver nota de arriba)
-  const r = await fetch(url, { headers: { "User-Agent": UA, "Accept": "application/json" } });
+  const r = await fetch(url, { headers: { "User-Agent": ua, "Accept": "application/json" } });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   return r.json();
 }
+
+// Fecha YYYY-MM-DD de hace n dias (0 = hoy) en UTC.
+const diaUTC = n => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
 
 const red2 = n => (typeof n === "number" ? Math.round(n * 100) / 100 : null);
 
@@ -100,32 +108,49 @@ const PUERTOS = {
   8443:"HTTPS alt",27017:"MongoDB",
 };
 
+// Convierte la respuesta de topports (objeto con claves "0","1",... mas
+// metadatos) en una lista. Devuelve [] si no trae ningun puerto.
+function leerPuertos(puertos) {
+  const lista = [];
+  if (!puertos) return lista;
+  for (const k of Object.keys(puertos)) {
+    const p = puertos[k];
+    if (p && typeof p === "object" && p.targetport !== undefined) {
+      lista.push({
+        puerto: Number(p.targetport),
+        nombre: PUERTOS[Number(p.targetport)] || "—",
+        registros: Number(p.records) || 0,
+        origenes: Number(p.sources) || 0,
+      });
+    }
+  }
+  lista.sort((a, b) => b.registros - a.registros);
+  return lista;
+}
+
 async function cargarCiber() {
-  const [infocon, puertos, resumen] = await Promise.all([
-    pedirJson("https://isc.sans.edu/api/infocon?json").catch(() => null),
-    pedirJson("https://isc.sans.edu/api/topports/records/4?json").catch(() => null),
-    pedirJson(`https://isc.sans.edu/api/dailysummary/${
-      new Date(Date.now() - 864e5).toISOString().slice(0, 10)}?json`).catch(() => null),
+  // topports SIN fecha devuelve solo metadatos ({date, limit}) hasta que ISC
+  // agrega el dia en curso, asi que se pide por fecha explicita empezando por
+  // ayer y retrocediendo si ese dia aun no esta disponible.
+  const puertosPorFecha = async () => {
+    for (const n of [1, 2, 3]) {
+      const j = await pedirJson(
+        `https://isc.sans.edu/api/topports/records/4/${diaUTC(n)}?json`, UA_ISC
+      ).catch(() => null);
+      const lista = leerPuertos(j);
+      if (lista.length) return lista;
+    }
+    return [];
+  };
+
+  const [infocon, lista, resumen] = await Promise.all([
+    pedirJson("https://isc.sans.edu/api/infocon?json", UA_ISC).catch(() => null),
+    puertosPorFecha(),
+    pedirJson(`https://isc.sans.edu/api/dailysummary/${diaUTC(1)}?json`, UA_ISC)
+      .catch(() => null),
   ]);
 
-  if (!infocon && !puertos && !resumen) throw new Error("ISC no responde");
-
-  // topports llega como objeto con claves "0","1","2"... mas metadatos
-  const lista = [];
-  if (puertos) {
-    for (const k of Object.keys(puertos)) {
-      const p = puertos[k];
-      if (p && typeof p === "object" && p.targetport !== undefined) {
-        lista.push({
-          puerto: Number(p.targetport),
-          nombre: PUERTOS[Number(p.targetport)] || "—",
-          registros: Number(p.records) || 0,
-          origenes: Number(p.sources) || 0,
-        });
-      }
-    }
-    lista.sort((a, b) => b.registros - a.registros);
-  }
+  if (!infocon && !lista.length && !resumen) throw new Error("ISC no responde");
 
   // dailysummary devuelve un array; se coge el dia mas reciente
   let hoy = null;
