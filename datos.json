@@ -2,54 +2,54 @@
   "bayer": {
     "precio": 53.34,
     "moneda": "EUR",
-    "variacion": -0.5,
-    "variacionPct": -0.93,
-    "apertura": 52.92,
-    "momento": "2026-12-11T18:09:12Z",
-    "estado": "Retail Early/Late",
+    "variacion": -0.02,
+    "variacionPct": -0.04,
+    "apertura": 53.4,
+    "momento": "2026-12-14T08:13:47Z",
+    "estado": "Continuous Trading",
     "fuente": "Xetra"
   },
   "bayerObsoleto": false,
   "ciber": {
     "infocon": "green",
     "hoy": {
-      "fecha": "2026-11-16",
-      "ataques": 2091800,
-      "origenes": 55964,
-      "objetivos": 356
+      "fecha": "2026-12-13",
+      "ataques": 14298144,
+      "origenes": 141948,
+      "objetivos": 709
     },
     "puertos": [
       {
         "puerto": 23,
         "nombre": "Telnet",
-        "registros": 476988,
-        "origenes": 4544
+        "registros": 641221,
+        "origenes": 14714
       },
       {
         "puerto": 22,
         "nombre": "SSH",
-        "registros": 131410,
-        "origenes": 4593
+        "registros": 572045,
+        "origenes": 14443
       },
       {
-        "puerto": 443,
-        "nombre": "HTTPS",
-        "registros": 57609,
-        "origenes": 4667
+        "puerto": 80,
+        "nombre": "HTTP",
+        "registros": 341543,
+        "origenes": 12350
       },
       {
-        "puerto": 16767,
-        "nombre": "—",
-        "registros": 53441,
-        "origenes": 2758
+        "puerto": 2222,
+        "nombre": "SSH alt",
+        "registros": 341146,
+        "origenes": 7476
       }
     ],
     "fuente": "SANS Internet Storm Center"
   },
-  "ciberObsoleto": true,
+  "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "14/12/2026 05:00",
+    "generado": "14/12/2026 09:00",
     "total": 31,
     "goa": {
       "min": 1.539,
@@ -78,5 +78,5 @@
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
   "carburantesObsoleto": false,
-  "actualizado": "2026-12-14T04:52:37.412Z"
+  "actualizado": "2026-12-14T08:28:56.924Z"
 }
