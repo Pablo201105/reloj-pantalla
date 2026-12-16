@@ -14,9 +14,9 @@
     "infocon": "green",
     "hoy": {
       "fecha": "2026-12-16",
-      "ataques": 125015,
-      "origenes": 13782,
-      "objetivos": 267
+      "ataques": 6538356,
+      "origenes": 84707,
+      "objetivos": 469
     },
     "puertos": [
       {
@@ -49,20 +49,20 @@
   "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "16/12/2026 08:00",
+    "generado": "16/12/2026 19:00",
     "total": 31,
     "goa": {
       "min": 1.499,
-      "media": 1.612,
+      "media": 1.607,
       "max": 1.759,
-      "rotulo": "BALLENOIL",
-      "direccion": "CARRETERA DAGANZO KM. 5",
+      "rotulo": "GASEXPRESS",
+      "direccion": "CARRETERA DAGANZO KM. 3",
       "estaciones": 31
     },
     "g95": {
       "min": 1.289,
-      "media": 1.4,
-      "max": 1.545,
+      "media": 1.398,
+      "max": 1.555,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
       "estaciones": 31
@@ -78,5 +78,5 @@
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
   "carburantesObsoleto": false,
-  "actualizado": "2026-12-16T07:43:51.781Z"
+  "actualizado": "2026-12-16T18:41:42.823Z"
 }
