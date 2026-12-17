@@ -14,9 +14,9 @@
     "infocon": "green",
     "hoy": {
       "fecha": "2026-12-17",
-      "ataques": 4670948,
-      "origenes": 76642,
-      "objetivos": 411
+      "ataques": 8148524,
+      "origenes": 109745,
+      "objetivos": 1002
     },
     "puertos": [
       {
@@ -49,23 +49,23 @@
   "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "17/12/2026 07:00",
-    "total": 31,
+    "generado": "17/12/2026 23:00",
+    "total": 32,
     "goa": {
       "min": 1.499,
-      "media": 1.603,
+      "media": 1.594,
       "max": 1.759,
       "rotulo": "GASEXPRESS",
       "direccion": "CARRETERA DAGANZO KM. 3",
-      "estaciones": 31
+      "estaciones": 32
     },
     "g95": {
-      "min": 1.289,
-      "media": 1.394,
+      "min": 1.279,
+      "media": 1.389,
       "max": 1.539,
-      "rotulo": "ALCAMPO",
-      "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
-      "estaciones": 31
+      "rotulo": "GASEXPRESS",
+      "direccion": "CARRETERA DAGANZO KM. 3",
+      "estaciones": 32
     },
     "adblue": {
       "min": 0.699,
@@ -77,6 +77,6 @@
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": true,
-  "actualizado": "2026-12-17T18:56:34.524Z"
+  "carburantesObsoleto": false,
+  "actualizado": "2026-12-17T22:42:08.798Z"
 }
