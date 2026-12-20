@@ -49,20 +49,20 @@
   "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "20/12/2026 12:00",
+    "generado": "20/12/2026 21:00",
     "total": 32,
     "goa": {
       "min": 1.499,
       "media": 1.589,
-      "max": 1.739,
+      "max": 1.729,
       "rotulo": "GASEXPRESS",
       "direccion": "CARRETERA DAGANZO KM. 3",
       "estaciones": 32
     },
     "g95": {
       "min": 1.279,
-      "media": 1.387,
-      "max": 1.545,
+      "media": 1.386,
+      "max": 1.535,
       "rotulo": "GASEXPRESS",
       "direccion": "CARRETERA DAGANZO KM. 3",
       "estaciones": 32
@@ -77,6 +77,6 @@
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": true,
-  "actualizado": "2026-12-20T16:13:29.697Z"
+  "carburantesObsoleto": false,
+  "actualizado": "2026-12-20T20:10:17.661Z"
 }
