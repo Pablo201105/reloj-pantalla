@@ -22,26 +22,26 @@
       {
         "puerto": 22,
         "nombre": "SSH",
-        "registros": 709472,
-        "origenes": 15060
+        "registros": 360428,
+        "origenes": 9804
       },
       {
         "puerto": 23,
         "nombre": "Telnet",
-        "registros": 481847,
-        "origenes": 14627
+        "registros": 312135,
+        "origenes": 9418
       },
       {
         "puerto": 443,
         "nombre": "HTTPS",
-        "registros": 429507,
-        "origenes": 19710
+        "registros": 287344,
+        "origenes": 12458
       },
       {
         "puerto": 2222,
         "nombre": "SSH alt",
-        "registros": 392124,
-        "origenes": 7433
+        "registros": 209709,
+        "origenes": 5669
       }
     ],
     "fuente": "SANS Internet Storm Center"
@@ -77,6 +77,6 @@
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": false,
-  "actualizado": "2026-12-19T21:41:58.798Z"
+  "carburantesObsoleto": true,
+  "actualizado": "2026-12-20T00:33:20.656Z"
 }
