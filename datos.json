@@ -13,10 +13,10 @@
   "ciber": {
     "infocon": "green",
     "hoy": {
-      "fecha": "2026-12-19",
-      "ataques": 6925384,
-      "origenes": 105204,
-      "objetivos": 459
+      "fecha": "2026-12-20",
+      "ataques": 8363,
+      "origenes": 3145,
+      "objetivos": 1
     },
     "puertos": [
       {
@@ -78,5 +78,5 @@
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
   "carburantesObsoleto": true,
-  "actualizado": "2026-12-20T00:33:20.656Z"
+  "actualizado": "2026-12-20T05:38:19.109Z"
 }
