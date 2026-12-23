@@ -49,14 +49,14 @@
   "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "23/12/2026 17:00",
+    "generado": "23/12/2026 22:00",
     "total": 32,
     "goa": {
       "min": 1.489,
-      "media": 1.589,
+      "media": 1.587,
       "max": 1.749,
-      "rotulo": "PLENERGY",
-      "direccion": "AVENIDA AVENIDA DE MADRID, 9",
+      "rotulo": "GASEXPRESS",
+      "direccion": "CARRETERA DAGANZO KM. 3",
       "estaciones": 32
     },
     "g95": {
@@ -78,5 +78,5 @@
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
   "carburantesObsoleto": false,
-  "actualizado": "2026-12-23T16:52:47.623Z"
+  "actualizado": "2026-12-23T21:50:47.514Z"
 }
