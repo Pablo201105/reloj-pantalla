@@ -14,34 +14,34 @@
     "infocon": "green",
     "hoy": {
       "fecha": "2026-12-23",
-      "ataques": 9665,
-      "origenes": 3314,
-      "objetivos": 1
+      "ataques": 3984634,
+      "origenes": 82497,
+      "objetivos": 411
     },
     "puertos": [
       {
         "puerto": 443,
         "nombre": "HTTPS",
-        "registros": 1397283,
-        "origenes": 12866
+        "registros": 3139546,
+        "origenes": 20757
       },
       {
         "puerto": 80,
         "nombre": "HTTP",
-        "registros": 449512,
-        "origenes": 7935
+        "registros": 1156396,
+        "origenes": 15758
       },
       {
         "puerto": 22,
         "nombre": "SSH",
-        "registros": 341735,
-        "origenes": 10229
+        "registros": 924268,
+        "origenes": 17415
       },
       {
         "puerto": 23,
         "nombre": "Telnet",
-        "registros": 304074,
-        "origenes": 8170
+        "registros": 884107,
+        "origenes": 16871
       }
     ],
     "fuente": "SANS Internet Storm Center"
@@ -49,19 +49,19 @@
   "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "23/12/2026 10:00",
+    "generado": "23/12/2026 17:00",
     "total": 32,
     "goa": {
-      "min": 1.499,
-      "media": 1.59,
-      "max": 1.759,
-      "rotulo": "GASEXPRESS",
-      "direccion": "CARRETERA DAGANZO KM. 3",
+      "min": 1.489,
+      "media": 1.589,
+      "max": 1.749,
+      "rotulo": "PLENERGY",
+      "direccion": "AVENIDA AVENIDA DE MADRID, 9",
       "estaciones": 32
     },
     "g95": {
       "min": 1.279,
-      "media": 1.386,
+      "media": 1.385,
       "max": 1.529,
       "rotulo": "GASEXPRESS",
       "direccion": "CARRETERA DAGANZO KM. 3",
@@ -78,5 +78,5 @@
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
   "carburantesObsoleto": false,
-  "actualizado": "2026-12-23T09:39:12.794Z"
+  "actualizado": "2026-12-23T16:52:47.623Z"
 }
