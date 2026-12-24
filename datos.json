@@ -46,7 +46,7 @@
     ],
     "fuente": "SANS Internet Storm Center"
   },
-  "ciberObsoleto": false,
+  "ciberObsoleto": true,
   "carburantes": {
     "municipio": "Alcalá de Henares",
     "generado": "24/12/2026 17:00",
@@ -77,6 +77,6 @@
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": false,
-  "actualizado": "2026-12-24T16:21:39.370Z"
+  "carburantesObsoleto": true,
+  "actualizado": "2026-12-24T21:30:11.516Z"
 }
