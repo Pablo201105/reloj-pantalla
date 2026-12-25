@@ -14,54 +14,54 @@
     "infocon": "green",
     "hoy": {
       "fecha": "2026-12-24",
-      "ataques": 6577,
-      "origenes": 2401,
-      "objetivos": 1
+      "ataques": 8537901,
+      "origenes": 112546,
+      "objetivos": 462
     },
     "puertos": [
       {
         "puerto": 443,
         "nombre": "HTTPS",
-        "registros": 1576384,
-        "origenes": 14373
+        "registros": 1269750,
+        "origenes": 9746
       },
       {
         "puerto": 80,
         "nombre": "HTTP",
-        "registros": 685755,
-        "origenes": 14533
-      },
-      {
-        "puerto": 23,
-        "nombre": "Telnet",
-        "registros": 622728,
-        "origenes": 9993
+        "registros": 401522,
+        "origenes": 8623
       },
       {
         "puerto": 22,
         "nombre": "SSH",
-        "registros": 472398,
-        "origenes": 11510
+        "registros": 362416,
+        "origenes": 9898
+      },
+      {
+        "puerto": 23,
+        "nombre": "Telnet",
+        "registros": 354887,
+        "origenes": 8537
       }
     ],
     "fuente": "SANS Internet Storm Center"
   },
-  "ciberObsoleto": true,
+  "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "24/12/2026 17:00",
+    "generado": "25/12/2026 02:00",
     "total": 32,
     "goa": {
       "min": 1.489,
-      "media": 1.589,
+      "media": 1.59,
       "max": 1.745,
-      "rotulo": "BALLENOIL",
-      "direccion": "CALLE ANTONIO SUAREZ, 4",
+      "rotulo": "GASEXPRESS",
+      "direccion": "CARRETERA DAGANZO KM. 3",
       "estaciones": 32
     },
     "g95": {
       "min": 1.279,
-      "media": 1.4,
+      "media": 1.399,
       "max": 1.549,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
@@ -77,6 +77,6 @@
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": true,
-  "actualizado": "2026-12-24T21:30:11.516Z"
+  "carburantesObsoleto": false,
+  "actualizado": "2026-12-25T01:46:40.050Z"
 }
