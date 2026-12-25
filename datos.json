@@ -13,35 +13,35 @@
   "ciber": {
     "infocon": "green",
     "hoy": {
-      "fecha": "2026-12-24",
-      "ataques": 15084071,
-      "origenes": 162041,
-      "objetivos": 501
+      "fecha": "2026-12-25",
+      "ataques": 2955609,
+      "origenes": 64349,
+      "objetivos": 393
     },
     "puertos": [
       {
         "puerto": 443,
         "nombre": "HTTPS",
-        "registros": 1269750,
-        "origenes": 9746
+        "registros": 3030133,
+        "origenes": 18317
       },
       {
         "puerto": 80,
         "nombre": "HTTP",
-        "registros": 401522,
-        "origenes": 8623
+        "registros": 1003791,
+        "origenes": 17070
       },
       {
         "puerto": 22,
         "nombre": "SSH",
-        "registros": 362416,
-        "origenes": 9898
+        "registros": 915002,
+        "origenes": 17202
       },
       {
-        "puerto": 23,
-        "nombre": "Telnet",
-        "registros": 354887,
-        "origenes": 8537
+        "puerto": 2222,
+        "nombre": "SSH alt",
+        "registros": 822645,
+        "origenes": 12161
       }
     ],
     "fuente": "SANS Internet Storm Center"
@@ -49,7 +49,7 @@
   "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "25/12/2026 09:00",
+    "generado": "25/12/2026 17:00",
     "total": 32,
     "goa": {
       "min": 1.489,
@@ -62,7 +62,7 @@
     "g95": {
       "min": 1.279,
       "media": 1.398,
-      "max": 1.549,
+      "max": 1.559,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
       "estaciones": 32
@@ -78,5 +78,5 @@
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
   "carburantesObsoleto": false,
-  "actualizado": "2026-12-25T08:41:25.555Z"
+  "actualizado": "2026-12-25T16:18:21.848Z"
 }
