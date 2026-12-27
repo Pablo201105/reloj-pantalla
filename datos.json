@@ -49,7 +49,7 @@
   "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "27/12/2026 03:00",
+    "generado": "27/12/2026 22:00",
     "total": 32,
     "goa": {
       "min": 1.489,
@@ -77,6 +77,6 @@
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": true,
-  "actualizado": "2026-12-27T16:37:01.504Z"
+  "carburantesObsoleto": false,
+  "actualizado": "2026-12-27T21:00:26.736Z"
 }
