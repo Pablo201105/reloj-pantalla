@@ -13,35 +13,35 @@
   "ciber": {
     "infocon": "green",
     "hoy": {
-      "fecha": "2026-12-26",
-      "ataques": 4977587,
-      "origenes": 82597,
-      "objetivos": 429
+      "fecha": "2026-12-27",
+      "ataques": 6479,
+      "origenes": 2465,
+      "objetivos": 1
     },
     "puertos": [
       {
         "puerto": 443,
         "nombre": "HTTPS",
-        "registros": 3107571,
-        "origenes": 20188
-      },
-      {
-        "puerto": 80,
-        "nombre": "HTTP",
-        "registros": 1096794,
-        "origenes": 16800
-      },
-      {
-        "puerto": 22,
-        "nombre": "SSH",
-        "registros": 1056819,
-        "origenes": 15979
+        "registros": 753850,
+        "origenes": 8001
       },
       {
         "puerto": 2222,
         "nombre": "SSH alt",
-        "registros": 1055745,
-        "origenes": 11046
+        "registros": 287017,
+        "origenes": 6067
+      },
+      {
+        "puerto": 80,
+        "nombre": "HTTP",
+        "registros": 286133,
+        "origenes": 5593
+      },
+      {
+        "puerto": 22,
+        "nombre": "SSH",
+        "registros": 233681,
+        "origenes": 6476
       }
     ],
     "fuente": "SANS Internet Storm Center"
@@ -49,11 +49,11 @@
   "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "26/12/2026 09:00",
+    "generado": "27/12/2026 03:00",
     "total": 32,
     "goa": {
       "min": 1.489,
-      "media": 1.589,
+      "media": 1.588,
       "max": 1.745,
       "rotulo": "GASEXPRESS",
       "direccion": "CARRETERA DAGANZO KM. 3",
@@ -61,8 +61,8 @@
     },
     "g95": {
       "min": 1.279,
-      "media": 1.397,
-      "max": 1.549,
+      "media": 1.396,
+      "max": 1.539,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
       "estaciones": 32
@@ -77,6 +77,6 @@
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": true,
-  "actualizado": "2026-12-26T23:00:11.072Z"
+  "carburantesObsoleto": false,
+  "actualizado": "2026-12-27T02:26:27.515Z"
 }
