@@ -13,35 +13,35 @@
   "ciber": {
     "infocon": "green",
     "hoy": {
-      "fecha": "2026-12-27",
-      "ataques": 7014142,
-      "origenes": 96494,
-      "objetivos": 456
+      "fecha": "2026-12-28",
+      "ataques": 6342,
+      "origenes": 2498,
+      "objetivos": 1
     },
     "puertos": [
       {
         "puerto": 443,
         "nombre": "HTTPS",
-        "registros": 23057,
-        "origenes": 569
+        "registros": 2145491,
+        "origenes": 16089
       },
       {
         "puerto": 2222,
         "nombre": "SSH alt",
-        "registros": 11517,
-        "origenes": 952
+        "registros": 863107,
+        "origenes": 9913
       },
       {
         "puerto": 80,
         "nombre": "HTTP",
-        "registros": 11100,
-        "origenes": 1379
+        "registros": 833985,
+        "origenes": 13102
       },
       {
         "puerto": 22,
         "nombre": "SSH",
-        "registros": 7380,
-        "origenes": 912
+        "registros": 705023,
+        "origenes": 14256
       }
     ],
     "fuente": "SANS Internet Storm Center"
@@ -49,20 +49,20 @@
   "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "28/12/2026 01:00",
+    "generado": "28/12/2026 19:00",
     "total": 32,
     "goa": {
-      "min": 1.489,
-      "media": 1.588,
+      "min": 1.479,
+      "media": 1.587,
       "max": 1.745,
-      "rotulo": "GASEXPRESS",
-      "direccion": "CARRETERA DAGANZO KM. 3",
+      "rotulo": "PLENERGY",
+      "direccion": "AVENIDA AVENIDA DE MADRID, 9",
       "estaciones": 32
     },
     "g95": {
       "min": 1.279,
       "media": 1.396,
-      "max": 1.539,
+      "max": 1.549,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
       "estaciones": 32
@@ -77,6 +77,6 @@
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": true,
-  "actualizado": "2026-12-28T07:48:50.364Z"
+  "carburantesObsoleto": false,
+  "actualizado": "2026-12-28T18:41:38.365Z"
 }
