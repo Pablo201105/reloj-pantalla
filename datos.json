@@ -14,34 +14,34 @@
     "infocon": "green",
     "hoy": {
       "fecha": "2026-12-27",
-      "ataques": 175110,
-      "origenes": 16831,
-      "objetivos": 287
+      "ataques": 7014142,
+      "origenes": 96494,
+      "objetivos": 456
     },
     "puertos": [
       {
         "puerto": 443,
         "nombre": "HTTPS",
-        "registros": 2881314,
-        "origenes": 17912
+        "registros": 23057,
+        "origenes": 569
       },
       {
         "puerto": 2222,
         "nombre": "SSH alt",
-        "registros": 1373415,
-        "origenes": 10961
-      },
-      {
-        "puerto": 22,
-        "nombre": "SSH",
-        "registros": 1109397,
-        "origenes": 16401
+        "registros": 11517,
+        "origenes": 952
       },
       {
         "puerto": 80,
         "nombre": "HTTP",
-        "registros": 986972,
-        "origenes": 14543
+        "registros": 11100,
+        "origenes": 1379
+      },
+      {
+        "puerto": 22,
+        "nombre": "SSH",
+        "registros": 7380,
+        "origenes": 912
       }
     ],
     "fuente": "SANS Internet Storm Center"
@@ -49,7 +49,7 @@
   "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "27/12/2026 22:00",
+    "generado": "28/12/2026 01:00",
     "total": 32,
     "goa": {
       "min": 1.489,
@@ -78,5 +78,5 @@
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
   "carburantesObsoleto": false,
-  "actualizado": "2026-12-27T21:00:26.736Z"
+  "actualizado": "2026-12-28T00:54:35.565Z"
 }
