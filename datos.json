@@ -49,7 +49,7 @@
   "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "29/12/2026 18:00",
+    "generado": "30/12/2026 00:00",
     "total": 32,
     "goa": {
       "min": 1.479,
@@ -61,8 +61,8 @@
     },
     "g95": {
       "min": 1.279,
-      "media": 1.4,
-      "max": 1.549,
+      "media": 1.396,
+      "max": 1.539,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
       "estaciones": 32
@@ -78,5 +78,5 @@
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
   "carburantesObsoleto": false,
-  "actualizado": "2026-12-29T17:45:26.001Z"
+  "actualizado": "2026-12-29T23:12:09.499Z"
 }
