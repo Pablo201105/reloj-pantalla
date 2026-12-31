@@ -14,54 +14,29 @@
     "infocon": "green",
     "hoy": {
       "fecha": "2026-12-30",
-      "ataques": 811932,
-      "origenes": 39151,
-      "objetivos": 327
+      "ataques": 8929935,
+      "origenes": 128911,
+      "objetivos": 467
     },
-    "puertos": [
-      {
-        "puerto": 443,
-        "nombre": "HTTPS",
-        "registros": 2498644,
-        "origenes": 30494
-      },
-      {
-        "puerto": 2222,
-        "nombre": "SSH alt",
-        "registros": 1478680,
-        "origenes": 12962
-      },
-      {
-        "puerto": 22,
-        "nombre": "SSH",
-        "registros": 1090296,
-        "origenes": 18593
-      },
-      {
-        "puerto": 23,
-        "nombre": "Telnet",
-        "registros": 947789,
-        "origenes": 15807
-      }
-    ],
+    "puertos": [],
     "fuente": "SANS Internet Storm Center"
   },
   "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "30/12/2026 19:00",
+    "generado": "31/12/2026 01:00",
     "total": 32,
     "goa": {
       "min": 1.479,
-      "media": 1.585,
-      "max": 1.745,
+      "media": 1.582,
+      "max": 1.739,
       "rotulo": "GASEXPRESS",
       "direccion": "CARRETERA DAGANZO KM. 3",
       "estaciones": 32
     },
     "g95": {
       "min": 1.279,
-      "media": 1.4,
+      "media": 1.402,
       "max": 1.569,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
@@ -78,5 +53,5 @@
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
   "carburantesObsoleto": false,
-  "actualizado": "2026-12-30T18:32:54.048Z"
+  "actualizado": "2026-12-31T00:00:43.264Z"
 }
