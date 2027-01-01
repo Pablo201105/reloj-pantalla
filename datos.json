@@ -13,35 +13,35 @@
   "ciber": {
     "infocon": "green",
     "hoy": {
-      "fecha": "2026-12-31",
-      "ataques": 7768154,
-      "origenes": 108044,
-      "objetivos": 453
+      "fecha": "2027-01-01",
+      "ataques": 4567,
+      "origenes": 1537,
+      "objetivos": 7
     },
     "puertos": [
       {
         "puerto": 443,
         "nombre": "HTTPS",
-        "registros": 902846,
-        "origenes": 11834
+        "registros": 1791541,
+        "origenes": 19451
       },
       {
         "puerto": 2222,
         "nombre": "SSH alt",
-        "registros": 540766,
-        "origenes": 9088
+        "registros": 1008660,
+        "origenes": 14870
       },
       {
         "puerto": 22,
         "nombre": "SSH",
-        "registros": 371741,
-        "origenes": 10969
+        "registros": 730671,
+        "origenes": 16706
       },
       {
         "puerto": 23,
         "nombre": "Telnet",
-        "registros": 315473,
-        "origenes": 7683
+        "registros": 665999,
+        "origenes": 13994
       }
     ],
     "fuente": "SANS Internet Storm Center"
@@ -49,19 +49,19 @@
   "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "01/01/2027 03:00",
+    "generado": "01/01/2027 10:00",
     "total": 32,
     "goa": {
       "min": 1.479,
-      "media": 1.588,
-      "max": 1.719,
+      "media": 1.59,
+      "max": 1.725,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
       "estaciones": 32
     },
     "g95": {
       "min": 1.279,
-      "media": 1.445,
+      "media": 1.454,
       "max": 1.63,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
@@ -78,5 +78,5 @@
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
   "carburantesObsoleto": false,
-  "actualizado": "2027-01-01T02:06:42.974Z"
+  "actualizado": "2027-01-01T09:55:22.106Z"
 }
