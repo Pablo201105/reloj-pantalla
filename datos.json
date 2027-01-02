@@ -13,35 +13,35 @@
   "ciber": {
     "infocon": "green",
     "hoy": {
-      "fecha": "2027-01-01",
-      "ataques": 7082000,
-      "origenes": 103658,
-      "objetivos": 428
+      "fecha": "2027-01-02",
+      "ataques": 9513,
+      "origenes": 3463,
+      "objetivos": 1
     },
     "puertos": [
       {
         "puerto": 443,
         "nombre": "HTTPS",
-        "registros": 741444,
-        "origenes": 19302
+        "registros": 1700815,
+        "origenes": 28012
       },
       {
         "puerto": 2222,
         "nombre": "SSH alt",
-        "registros": 410310,
-        "origenes": 8492
+        "registros": 869155,
+        "origenes": 13961
       },
       {
         "puerto": 23,
         "nombre": "Telnet",
-        "registros": 353661,
-        "origenes": 6688
+        "registros": 806007,
+        "origenes": 14049
       },
       {
         "puerto": 22,
         "nombre": "SSH",
-        "registros": 309054,
-        "origenes": 8055
+        "registros": 729589,
+        "origenes": 14390
       }
     ],
     "fuente": "SANS Internet Storm Center"
@@ -78,5 +78,5 @@
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
   "carburantesObsoleto": true,
-  "actualizado": "2027-01-02T03:41:32.769Z"
+  "actualizado": "2027-01-02T11:09:14.460Z"
 }
