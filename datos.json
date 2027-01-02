@@ -49,22 +49,22 @@
   "ciberObsoleto": false,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "01/01/2027 18:00",
+    "generado": "02/01/2027 18:00",
     "total": 32,
     "goa": {
       "min": 1.479,
-      "media": 1.59,
+      "media": 1.589,
       "max": 1.719,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
       "estaciones": 32
     },
     "g95": {
-      "min": 1.319,
-      "media": 1.46,
-      "max": 1.64,
-      "rotulo": "GASEXPRESS",
-      "direccion": "CARRETERA DAGANZO KM. 3",
+      "min": 1.349,
+      "media": 1.464,
+      "max": 1.63,
+      "rotulo": "PLENERGY",
+      "direccion": "AVENIDA AVENIDA DE MADRID, 9",
       "estaciones": 32
     },
     "adblue": {
@@ -77,6 +77,6 @@
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": true,
-  "actualizado": "2027-01-02T11:09:14.460Z"
+  "carburantesObsoleto": false,
+  "actualizado": "2027-01-02T17:27:39.376Z"
 }
